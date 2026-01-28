@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu Portfólio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+    header {
+      padding: 60px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #6366f1, #22d3ee);
+      color: #020617;
+    }
+    header h1 {
+      margin-bottom: 10px;
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.1rem;
+    }
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+    h2 {
+      margin-bottom: 30px;
+      font-size: 2rem;
+      border-left: 5px solid #6366f1;
+      padding-left: 15px;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #020617;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+    .card h3 {
+      margin-top: 0;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background: #020617;
+      color: #94a3b8;
+    }
+    a {
+      color: #22d3ee;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Seu Nome</h1>
+    <p>Artista • Designer • Desenvolvedor • Criador</p>
+  </header>  <section>
+    <h2>Sobre mim</h2>
+    <p>
+      Escreva aqui uma breve apresentação sobre você, seu trabalho e o que te move.
+      Este espaço é perfeito para contar sua história e criar conexão.
+    </p>
+  </section>  <section>
+    <h2>Trabalhos</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Projeto 1</h3>
+        <p>Descrição curta do projeto. O que é, para quem foi feito e por quê.</p>
+      </div>
+      <div class="card">
+        <h3>Projeto 2</h3>
+        <p>Descrição curta do projeto. O que é, para quem foi feito e por quê.</p>
+      </div>
+      <div class="card">
+        <h3>Projeto 3</h3>
+        <p>Descrição curta do projeto. O que é, para quem foi feito e por quê.</p>
+      </div>
+    </div>
+  </section>  <section>
+    <h2>Contato</h2>
+    <p>
+      Email: <a href="mailto:seuemail@email.com">seuemail@email.com</a><br />
+      Instagram: <a href="#">@seuusuario</a><br />
+      LinkedIn / Behance / GitHub
+    </p>
+  </section>  <footer>
+    <p>© 2026 • Seu Nome</p>
+  </footer>
+</body>
+</html>
